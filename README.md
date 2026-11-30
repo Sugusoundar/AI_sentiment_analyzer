@@ -31,6 +31,3 @@ Build a simple sentiment analysis application using Hugging Face Transformers wi
 ## Learning Outcome
 Learned how to integrate a pretrained Transformer model into a Python application and perform NLP-based sentiment classification.
 
----
-
-⭐ Day 01 of #30DaysOfMiniAIProjects
